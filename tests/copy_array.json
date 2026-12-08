@@ -1,0 +1,29 @@
+[
+  { "op": "LOAD_CONST", "arg": 10 },
+  { "op": "WRITE_MEM", "arg": 1024 },
+
+  { "op": "LOAD_CONST", "arg": 20 },
+  { "op": "WRITE_MEM", "arg": 1028 },
+
+  { "op": "LOAD_CONST", "arg": 30 },
+  { "op": "WRITE_MEM", "arg": 1032 },
+
+  { "op": "LOAD_CONST", "arg": 40 },
+  { "op": "WRITE_MEM", "arg": 1036 },
+
+  { "op": "LOAD_CONST", "arg": 1024 },
+  { "op": "READ_MEM" },
+  { "op": "WRITE_MEM", "arg": 1536 },
+
+  { "op": "LOAD_CONST", "arg": 1028 },
+  { "op": "READ_MEM" },
+  { "op": "WRITE_MEM", "arg": 1540 },
+
+  { "op": "LOAD_CONST", "arg": 1032 },
+  { "op": "READ_MEM" },
+  { "op": "WRITE_MEM", "arg": 1544 },
+
+  { "op": "LOAD_CONST", "arg": 1036 },
+  { "op": "READ_MEM" },
+  { "op": "WRITE_MEM", "arg": 1548 }
+]

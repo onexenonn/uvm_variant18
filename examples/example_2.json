@@ -1,0 +1,170 @@
+[
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1024
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1028
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1032
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1036
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1040
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1044
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1048
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1052
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 2048
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 1024
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 1028
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 1032
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 1036
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 1040
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 1044
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 1048
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 1052
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 39
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  }
+]

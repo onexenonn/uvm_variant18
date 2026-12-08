@@ -1,0 +1,18 @@
+[
+  {
+    "op": "LOAD_CONST",
+    "arg": 25
+  },
+  {
+    "op": "LOAD_CONST",
+    "arg": 40
+  },
+  {
+    "op": "MIN",
+    "arg": 0
+  },
+  {
+    "op": "WRITE_MEM",
+    "arg": 1024
+  }
+]
